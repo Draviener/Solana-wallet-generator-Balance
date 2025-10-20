@@ -27,7 +27,6 @@ This Python script automatically generates new Solana addresses, checks their ba
    ```bash
    python sol_checker.py
    ```
-   Compiled version https://github.com/Tieuvanna/solana-wallet-checker/releases/download/check-sol/sol-checker.zip
 
 ## 🔄 How It Works?
 1. The script creates a new key pair (private + public).
@@ -50,7 +49,7 @@ Balance: 1000000000 lamports (1 SOL)
 - Use this tool **for educational purposes only**.
 
 ## 👨‍💻 Author
-**Your Name** – [GitHub](https://github.com/Tieuvanna)
+**Your Name** – [GitHub](https://github.com/Draviener)
 
 ## ✅ License
 This project is distributed under the **MIT** license.
